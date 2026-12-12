@@ -970,3 +970,39 @@ ul {
   transform: translateY(-2px);
   outline: none;
 }
+
+.footer-address {
+  max-width: 520px;
+  margin: 0 auto 14px;
+  color: rgba(248, 230, 206, 0.72);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  letter-spacing: 0.04em;
+}
+
+.footer-address span {
+  color: var(--dorado);
+  font-size: 0.42rem;
+  vertical-align: middle;
+  margin-right: 7px;
+}
+
+@media (max-width: 560px) {
+  .footer-links {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: min(290px, 100%);
+    gap: 8px;
+  }
+
+  .footer-links a {
+    width: 100%;
+    justify-content: center;
+    min-height: 46px;
+  }
+
+  .footer-address {
+    max-width: 280px;
+    font-size: 0.74rem;
+  }
+}
