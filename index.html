@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brumelia Café - Menú digital. Café caliente, bebidas frías y pan dulce en un ambiente acogedor con esencia navideña.">
+  <meta name="keywords" content="Brumelia Café, café, menú, bebidas, pan dulce, cold brew, latte">
+  <meta name="author" content="Brumelia Café">
+  <meta name="theme-color" content="#650B08">
+  <meta property="og:title" content="Brumelia Café | Menú">
+  <meta property="og:description" content="Descubre nuestro menú de café caliente, bebidas frías y pan dulce.">
+  <meta property="og:type" content="website">
+  <title>Brumelia Café | Menú</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Decoraciones de fondo -->
+  <div class="scene" aria-hidden="true">
+    <!-- Ramas superiores -->
+    <svg class="decor decor-pine decor-pine-tl" viewBox="0 0 260 180" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="pineG1" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#3f6b4a"/>
+          <stop offset="100%" style="stop-color:#1f3d2a"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#pineG1)" stroke-linecap="round">
+        <path d="M10 10 C 60 30, 120 40, 200 35" stroke-width="3.5"/>
+        <path d="M20 20 C 50 60, 90 100, 130 150" stroke-width="3"/>
+        <g stroke-width="1.5" fill="url(#pineG1)" fill-opacity="0.85">
+          <!-- agujas rama superior -->
+          <path d="M55 28 L35 10 L60 22 Z"/><path d="M55 28 L40 35 L65 32 Z"/><path d="M55 28 L70 12 L75 28 Z"/>
+          <path d="M90 33 L70 15 L95 27 Z"/><path d="M90 33 L75 42 L100 38 Z"/><path d="M90 33 L108 18 L112 35 Z"/>
+          <path d="M130 35 L110 18 L135 28 Z"/><path d="M130 35 L115 45 L140 40 Z"/><path d="M130 35 L150 20 L152 38 Z"/>
+          <path d="M170 36 L150 22 L175 30 Z"/><path d="M170 36 L155 48 L178 42 Z"/><path d="M170 36 L190 26 L188 42 Z"/>
+          <!-- agujas rama diagonal -->
+          <path d="M45 55 L25 45 L45 65 Z"/><path d="M45 55 L55 40 L60 60 Z"/><path d="M45 55 L30 70 L52 72 Z"/>
+          <path d="M70 85 L50 75 L70 95 Z"/><path d="M70 85 L82 70 L86 90 Z"/><path d="M70 85 L55 100 L78 102 Z"/>
+          <path d="M95 115 L75 105 L95 125 Z"/><path d="M95 115 L108 100 L112 120 Z"/><path d="M95 115 L80 130 L102 132 Z"/>
+        </g>
+        <!-- ramitas finas -->
+        <path d="M75 30 L85 55" stroke-width="1.2"/><path d="M110 34 L125 58" stroke-width="1.2"/>
+        <path d="M60 70 L85 78" stroke-width="1.2"/><path d="M85 100 L110 105" stroke-width="1.2"/>
+      </g>
+      <!-- esfera roja -->
+      <g class="ornament ornament-tl">
+        <line x1="145" y1="38" x2="145" y2="62" stroke="#C9A36A" stroke-width="1"/>
+        <rect x="140" y="58" width="10" height="6" rx="1" fill="#C9A36A"/>
+        <circle cx="145" cy="82" r="18" fill="url(#ornRed)"/>
+        <ellipse cx="139" cy="76" rx="5" ry="7" fill="#f2b0a8" fill-opacity="0.55"/>
+        <circle cx="138" cy="74" r="2" fill="#fff6f2" fill-opacity="0.8"/>
+      </g>
+      <defs>
+        <radialGradient id="ornRed" cx="35%" cy="30%" r="70%">
+          <stop offset="0%" style="stop-color:#d45a52"/>
+          <stop offset="45%" style="stop-color:#a51c1a"/>
+          <stop offset="100%" style="stop-color:#5a0a0a"/>
+        </radialGradient>
+      </defs>
+    </svg>
+
+    <svg class="decor decor-pine decor-pine-tr" viewBox="0 0 260 180" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="url(#pineG1)" stroke-linecap="round">
+        <path d="M250 10 C 200 30, 140 40, 60 35" stroke-width="3.5"/>
+        <path d="M240 20 C 210 60, 170 100, 130 150" stroke-width="3"/>
+        <g stroke-width="1.5" fill="url(#pineG1)" fill-opacity="0.85">
+          <path d="M205 28 L225 10 L200 22 Z"/><path d="M205 28 L220 35 L195 32 Z"/><path d="M205 28 L190 12 L185 28 Z"/>
+          <path d="M170 33 L190 15 L165 27 Z"/><path d="M170 33 L185 42 L160 38 Z"/><path d="M170 33 L152 18 L148 35 Z"/>
+          <path d="M130 35 L150 18 L125 28 Z"/><path d="M130 35 L145 45 L120 40 Z"/><path d="M130 35 L110 20 L108 38 Z"/>
+          <path d="M90 36 L110 22 L85 30 Z"/><path d="M90 36 L105 48 L82 42 Z"/><path d="M90 36 L70 26 L72 42 Z"/>
+          <path d="M215 55 L235 45 L215 65 Z"/><path d="M215 55 L205 40 L200 60 Z"/><path d="M215 55 L230 70 L208 72 Z"/>
+          <path d="M190 85 L210 75 L190 95 Z"/><path d="M190 85 L178 70 L174 90 Z"/><path d="M190 85 L205 100 L182 102 Z"/>
+          <path d="M165 115 L185 105 L165 125 Z"/><path d="M165 115 L152 100 L148 120 Z"/><path d="M165 115 L180 130 L158 132 Z"/>
+        </g>
+        <path d="M185 30 L175 55" stroke-width="1.2"/><path d="M150 34 L135 58" stroke-width="1.2"/>
+        <path d="M200 70 L175 78" stroke-width="1.2"/><path d="M175 100 L150 105" stroke-width="1.2"/>
+      </g>
+      <g class="ornament ornament-tr">
+        <line x1="115" y1="38" x2="115" y2="62" stroke="#C9A36A" stroke-width="1"/>
+        <rect x="110" y="58" width="10" height="6" rx="1" fill="#C9A36A"/>
+        <circle cx="115" cy="82" r="18" fill="url(#ornRed)"/>
+        <ellipse cx="109" cy="76" rx="5" ry="7" fill="#f2b0a8" fill-opacity="0.55"/>
+        <circle cx="108" cy="74" r="2" fill="#fff6f2" fill-opacity="0.8"/>
+      </g>
+    </svg>
+
+    <!-- Copos de nieve -->
+    <div class="snowflakes" id="snowflakes">
+      <span class="snowflake" style="--x:6%;--d:14s;--delay:0s;--s:1;--o:0.55;">&#10052;</span>
+      <span class="snowflake" style="--x:14%;--d:18s;--delay:2s;--s:0.7;--o:0.35;">&#10053;</span>
+      <span class="snowflake" style="--x:22%;--d:16s;--delay:5s;--s:0.9;--o:0.45;">&#10052;</span>
+      <span class="snowflake" style="--x:33%;--d:20s;--delay:1s;--s:0.6;--o:0.3;">&#10053;</span>
+      <span class="snowflake" style="--x:48%;--d:15s;--delay:7s;--s:1.1;--o:0.4;">&#10052;</span>
+      <span class="snowflake" style="--x:58%;--d:19s;--delay:3s;--s:0.75;--o:0.35;">&#10053;</span>
+      <span class="snowflake" style="--x:67%;--d:17s;--delay:9s;--s:0.85;--o:0.4;">&#10052;</span>
+      <span class="snowflake" style="--x:76%;--d:21s;--delay:4s;--s:0.65;--o:0.3;">&#10053;</span>
+      <span class="snowflake" style="--x:85%;--d:15s;--delay:6s;--s:1;--o:0.5;">&#10052;</span>
+      <span class="snowflake" style="--x:92%;--d:18s;--delay:8s;--s:0.8;--o:0.38;">&#10053;</span>
+      <span class="snowflake" style="--x:28%;--d:22s;--delay:11s;--s:0.55;--o:0.25;">&#10052;</span>
+      <span class="snowflake" style="--x:72%;--d:16s;--delay:12s;--s:0.7;--o:0.32;">&#10053;</span>
+    </div>
+
+    <!-- Árboles nevados inferiores -->
+    <svg class="decor decor-trees" viewBox="0 0 1200 180" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="treeG" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" style="stop-color:#7a1a18"/>
+          <stop offset="100%" style="stop-color:#4a0808"/>
+        </linearGradient>
+        <linearGradient id="snowCap" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" style="stop-color:#F8E6CE" stop-opacity="0.9"/>
+          <stop offset="100%" style="stop-color:#F8E6CE" stop-opacity="0.0"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#treeG)">
+        <!-- bosque de fondo -->
+        <polygon points="0,180 0,120 40,60 80,120 120,70 170,130 210,80 260,140 300,90 360,150 400,100 450,150 500,85 560,150 600,95 660,155 700,100 760,150 800,75 860,145 900,90 960,150 1000,80 1060,145 1100,95 1160,140 1200,110 1200,180"/>
+        <!-- capa de nieve en puntas -->
+        <g fill="#F8E6CE" fill-opacity="0.22">
+          <polygon points="40,60 25,85 55,85"/>
+          <polygon points="120,70 100,100 140,100"/>
+          <polygon points="210,80 190,110 230,110"/>
+          <polygon points="300,90 280,120 320,120"/>
+          <polygon points="400,100 380,128 420,128"/>
+          <polygon points="500,85 478,118 522,118"/>
+          <polygon points="600,95 578,125 622,125"/>
+          <polygon points="700,100 678,130 722,130"/>
+          <polygon points="800,75 775,112 825,112"/>
+          <polygon points="900,90 878,122 922,122"/>
+          <polygon points="1000,80 978,112 1022,112"/>
+          <polygon points="1100,95 1078,125 1122,125"/>
+        </g>
+      </g>
+      <!-- suelo nevado suave -->
+      <path d="M0,160 C150,150 300,168 450,155 C600,142 750,168 900,152 C1050,138 1150,158 1200,150 L1200,180 L0,180 Z" fill="#F8E6CE" fill-opacity="0.07"/>
+    </svg>
+  </div>
+
+  <div class="page">
+    <header class="hero" id="inicio">
+      <p class="eyebrow reveal">Menú</p>
+
+      <div class="logo reveal">
+        <div class="logo-topline">
+          <span class="logo-rule"></span>
+          <span class="logo-ornament" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19" stroke="#C9A36A" stroke-width="0.8"/>
+              <circle cx="12" cy="12" r="2.5" fill="#C9A36A" fill-opacity="0.5" stroke="#C9A36A" stroke-width="0.6"/>
+            </svg>
+          </span>
+          <span class="logo-rule"></span>
+        </div>
+
+        <div class="brand-mark">
+          <img
+            class="brand-emblem"
+            src="assets/images/Brumelia Café Holiday Emblem.png"
+            alt="Brumelia Café"
+          >
+        </div>
+
+        <p class="brand-sub">CAFÉ</p>
+
+        <div class="logo-flower" aria-hidden="true">
+          <!-- Flor de Nochebuena -->
+          <!-- <svg viewBox="0 0 120 90" width="120" height="90" xmlns="http://www.w3.org/2000/svg"> -->
+            <defs>
+              <radialGradient id="petalR" cx="40%" cy="35%" r="70%">
+                <stop offset="0%" style="stop-color:#d86860"/>
+                <stop offset="100%" style="stop-color:#8f1a18"/>
+              </radialGradient>
+              <radialGradient id="petalR2" cx="40%" cy="35%" r="70%">
+                <stop offset="0%" style="stop-color:#c4544e"/>
+                <stop offset="100%" style="stop-color:#6f1210"/>
+              </radialGradient>
+              <radialGradient id="leafG" cx="40%" cy="30%" r="70%">
+                <stop offset="0%" style="stop-color:#6a9a72"/>
+                <stop offset="100%" style="stop-color:#2f5a3a"/>
+              </radialGradient>
+            </defs>
+            <!-- hojas verdes atrás -->
+            <g fill="url(#leafG)">
+              <ellipse cx="30" cy="58" rx="22" ry="9" transform="rotate(-25 30 58)"/>
+              <ellipse cx="90" cy="58" rx="22" ry="9" transform="rotate(25 90 58)"/>
+              <ellipse cx="60" cy="72" rx="10" ry="20"/>
+            </g>
+            <!-- pétalos rojos traseros -->
+            <g fill="url(#petalR2)">
+              <ellipse cx="35" cy="40" rx="14" ry="26" transform="rotate(-35 35 40)"/>
+              <ellipse cx="85" cy="40" rx="14" ry="26" transform="rotate(35 85 40)"/>
+              <ellipse cx="60" cy="22" rx="13" ry="24"/>
+              <ellipse cx="28" cy="58" rx="12" ry="22" transform="rotate(-70 28 58)"/>
+              <ellipse cx="92" cy="58" rx="12" ry="22" transform="rotate(70 92 58)"/>
+            </g>
+            <!-- pétalos rojos delanteros -->
+            <g fill="url(#petalR)">
+              <ellipse cx="45" cy="45" rx="12" ry="22" transform="rotate(-20 45 45)"/>
+              <ellipse cx="75" cy="45" rx="12" ry="22" transform="rotate(20 75 45)"/>
+              <ellipse cx="60" cy="32" rx="11" ry="22"/>
+              <ellipse cx="42" cy="60" rx="11" ry="18" transform="rotate(-55 42 60)"/>
+              <ellipse cx="78" cy="60" rx="11" ry="18" transform="rotate(55 78 60)"/>
+            </g>
+            <!-- venas de pétalos -->
+            <g stroke="#f0c8c0" stroke-width="0.6" fill="none" opacity="0.5">
+              <line x1="60" y1="28" x2="60" y2="50"/>
+              <line x1="45" y1="40" x2="55" y2="52"/>
+              <line x1="75" y1="40" x2="65" y2="52"/>
+            </g>
+            <!-- centro amarillo -->
+            <g fill="#e8c85a">
+              <circle cx="56" cy="50" r="2.2"/><circle cx="64" cy="50" r="2.2"/>
+              <circle cx="60" cy="46" r="2.2"/><circle cx="60" cy="54" r="2.2"/>
+              <circle cx="52" cy="54" r="1.8"/><circle cx="68" cy="54" r="1.8"/>
+              <circle cx="56" cy="58" r="1.8"/><circle cx="64" cy="58" r="1.8"/>
+              <circle cx="60" cy="50" r="2" fill="#f5dd7a"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="logo-bottomline">
+          <span class="logo-rule"></span>
+          <span class="logo-diamond" aria-hidden="true"></span>
+          <span class="logo-rule"></span>
+        </div>
+      </div>
+
+      <p class="tagline reveal">Calidez en cada taza</p>
+    </header>
+
+    <main class="menu" id="menu">
+      <div class="menu-grid">
+        <!-- Columna: Café Caliente -->
+        <section class="menu-section reveal" aria-labelledby="cafe-caliente">
+          <div class="section-head">
+            <p class="section-kicker">De la casa</p>
+            <h2 class="section-title" id="cafe-caliente">Café Caliente</h2>
+            <div class="size-legend" aria-label="Tamaños disponibles">
+              <span>Chico</span>
+              <span class="size-sep">/</span>
+              <span>Grande</span>
+            </div>
+          </div>
+          <div class="ornate-divider" aria-hidden="true">
+            <span class="ornate-line"></span>
+            <span class="ornate-gem"></span>
+            <span class="ornate-line"></span>
+          </div>
+
+          <ul class="menu-list">
+            <li class="menu-item">
+              <span class="item-name">Espresso</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$45</span>
+                <span class="price price-empty" data-size="Grande" aria-label="No disponible en grande">&mdash;</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Americano</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$25</span>
+                <span class="price" data-size="Grande">$30</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Latte</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$55</span>
+                <span class="price" data-size="Grande">$60</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Café de olla con piloncillo</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$25</span>
+                <span class="price" data-size="Grande">$30</span>
+              </span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Columna: Bebidas Frías -->
+        <section class="menu-section reveal" aria-labelledby="bebidas-frias">
+          <div class="section-head">
+            <p class="section-kicker">Para refrescar</p>
+            <h2 class="section-title" id="bebidas-frias">Bebidas Frías</h2>
+            <div class="size-legend" aria-label="Tamaños disponibles">
+              <span>Chico</span>
+              <span class="size-sep">/</span>
+              <span>Grande</span>
+            </div>
+          </div>
+          <div class="ornate-divider" aria-hidden="true">
+            <span class="ornate-line"></span>
+            <span class="ornate-gem"></span>
+            <span class="ornate-line"></span>
+          </div>
+
+          <ul class="menu-list">
+            <li class="menu-item">
+              <span class="item-name">Cold Brew</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$60</span>
+                <span class="price" data-size="Grande">$70</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Cold Brew + Vainilla</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$65</span>
+                <span class="price" data-size="Grande">$75</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Latte frío</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$60</span>
+                <span class="price" data-size="Grande">$70</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Americano frío</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$55</span>
+                <span class="price" data-size="Grande">$60</span>
+              </span>
+            </li>
+            <li class="menu-item">
+              <span class="item-name">Moka frío</span>
+              <span class="item-leader" aria-hidden="true"></span>
+              <span class="item-prices">
+                <span class="price" data-size="Chico">$65</span>
+                <span class="price" data-size="Grande">$75</span>
+              </span>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Sección Pan -->
+      <section class="menu-section menu-section-pan reveal" aria-labelledby="pan">
+        <div class="pan-divider ornate-divider ornate-divider-wide" aria-hidden="true">
+          <span class="ornate-line"></span>
+          <span class="ornate-gem"></span>
+          <span class="ornate-line"></span>
+        </div>
+
+        <div class="section-head section-head-center">
+          <p class="section-kicker">Para acompañar</p>
+          <h2 class="section-title" id="pan">Pan</h2>
+        </div>
+
+        <ul class="menu-list menu-list-pan">
+          <li class="menu-item menu-item-single">
+            <span class="item-name">Pan dulce</span>
+            <span class="item-leader" aria-hidden="true"></span>
+            <span class="item-prices">
+              <span class="price">$15</span>
+            </span>
+          </li>
+          <li class="menu-item menu-item-single">
+            <span class="item-name">Galleta de chispas de chocolate</span>
+            <span class="item-leader" aria-hidden="true"></span>
+            <span class="item-prices">
+              <span class="price">$15</span>
+            </span>
+          </li>
+        </ul>
+
+        <div class="ornate-divider ornate-divider-wide" aria-hidden="true">
+          <span class="ornate-line"></span>
+          <span class="ornate-gem"></span>
+          <span class="ornate-line"></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <p class="footer-message">Hecho con calidez para acompañar tus momentos.</p>
+      <p class="footer-brand"><span class="footer-flower" aria-hidden="true">&#10045;</span> Brumelia Café <span class="footer-flower" aria-hidden="true">&#10045;</span></p>
+      <p class="footer-note">Precios en MXN · Chico y grande</p>
+      <p class="visit-counter" aria-live="polite">Visitas: <span id="visit-count">—</span></p>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
