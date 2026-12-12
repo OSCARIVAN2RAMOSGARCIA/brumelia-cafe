@@ -930,3 +930,43 @@ ul {
   .snowflakes { display: none; }
   .reveal { opacity: 1; transform: none; }
 }
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px auto 14px;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 9px 14px;
+  border: 1px solid rgba(201, 163, 106, 0.48);
+  border-radius: 999px;
+  color: var(--crema);
+  background: rgba(74, 7, 7, 0.28);
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  transition: border-color var(--transition), background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.footer-links a svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--dorado-claro);
+  border-color: var(--dorado-claro);
+  background: rgba(201, 163, 106, 0.12);
+  transform: translateY(-2px);
+  outline: none;
+}
